@@ -1,0 +1,36 @@
+# Universal Data Analyser
+
+A lightweight, self-contained Streamlit application designed for instant, automated Exploratory Data Analysis (EDA). With zero configuration required, users can simply upload any CSV or Excel file and immediately receive a structured, production-grade statistical and visual breakdown of their data.
+
+---
+
+## What is this Application & What Does It Do?
+
+The Universal Data Analyser acts as an instant, interactive data profiling dashboard. Instead of writing repetitive pandas or plotly scripts to understand a new dataset, this application automates the initial data discovery phase.
+
+### Core Processing Engines:
+*   **Automated Profiling & Preview:** Instantly identifies row/column counts, missing records, data types, and distinct unique entries.
+*   **Data Quality Scoring Index:** Evaluates the health of your dataset out of 100 based on a weighted formula of Completeness (50%), Uniqueness (30%), and Consistency (20%). It also maps out missing value concentrations and surfaces duplicate rows.
+*   **Descriptive Statistical Compute:** Surfaces central tendency metrics (mean, median, std dev) alongside advanced distributions like skewness, kurtosis, and structural outlier counts.
+*   **Dynamic Visualisation Suite:** Renders fully interactive, real-time correlation heatmaps (using RdBu_r divergence indexing) and dynamic distribution curves (histograms/box plots) via Plotly.
+*   **Categorical Breakdown:** Automatically isolates object/boolean flags to chart frequency distributions and presence percentages for non-numeric parameters.
+
+---
+
+## Who is This For & Who Can Use It?
+
+This tool is explicitly built for professionals, students, and researchers who handle tabular data regularly and need to bypass the friction of setting up local notebooks:
+
+*   **Data Analysts & Business Intelligence Engineers:** To run a rapid initial sanity check on data dumps or client spreadsheets before piping them into SQL, Tableau, or dedicated ETL pipelines.
+*   **Product Managers & Business Operators:** To verify sales, marketing, or operational metrics without waiting on technical teams or manually sorting cluttered Excel filters.
+*   **Researchers & Students:** To quickly validate empirical data structures, track missing samples, and export summary text statistics for reports.
+*   **Machine Learning Practitioners:** To audit raw training feature sets for early outlier detection and multi-collinearity checks before feature engineering.
+
+---
+
+## What Value & Efficiency Does It Provide?
+
+*   **Eliminates Scripting Friction:** Saves hours spent writing boilerplate Python code (`df.describe()`, `df.isna().sum()`, `sns.heatmap()`) just to look at a new spreadsheet.
+*   **Zero-Install Cloud Readability:** Operates as a pure browser interface. Non-technical stakeholders can easily use the panel without installing Python, Anaconda, or handling complex dependencies.
+*   **Data Privacy & Session Isolation:** Processes files strictly inside the active runtime memory cache (`@st.cache_data`). No data is permanently stored or uploaded to third-party databases, ensuring local compliance.
+*   **One-Click Executive Reporting:** Compiles multi-layered metrics into a clean, standalone plain-text report (`.txt`) and filtered dataset (`.csv`) for instant archival or team sharing.
